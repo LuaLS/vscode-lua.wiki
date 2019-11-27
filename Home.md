@@ -1,0 +1,1 @@
+This is a VSCode language extension package for https://github.com/sumneko/lua-language-server
